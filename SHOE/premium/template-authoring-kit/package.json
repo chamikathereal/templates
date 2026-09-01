@@ -1,0 +1,10 @@
+{
+  "name": "marketplace-template-authoring-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marketplace template guides, starter, prompts, and standalone preflight validator.",
+  "scripts": {
+    "validate": "node tools/marketplace-template-validator.cjs validate",
+    "package:template": "node tools/marketplace-template-validator.cjs package"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "project": { "id": "starter-demo", "title": "Starter Demo", "status": "APPROVED" },
+  "merchant": { "businessName": "Northstar Works", "description": "A dependable local business." },
+  "template": {
+    "id": "starter-template",
+    "name": "Marketplace Starter",
+    "engine": "NEXT_STATIC_EXPORT",
+    "structure": {
+      "pages": ["home", "about_us", "services", "contact"],
+      "theme": {
+        "primaryColor": "#2563eb",
+        "secondaryColor": "#0f172a",
+        "accentColor": "#14b8a6",
+        "backgroundColor": "#ffffff",
+        "textColor": "#0f172a",
+        "headingFont": "Inter",
+        "bodyFont": "Inter",
+        "baseSize": "16px",
+        "heroMinHeight": "72vh",
+        "sectionPadding": "5rem"
+      }
+    }
+  },
+  "requirements": {
+    "requiredPages": ["home", "about_us", "services", "contact"],
+    "requiredFeatures": []
+  },
+  "content": {
+    "common": {
+      "websiteTitle": "Northstar Works",
+      "shortDescription": "Practical expertise, thoughtful service, and dependable delivery for every customer.",
+      "logoUrl": "/placeholder.svg",
+      "headerCtaLabel": "Contact Us",
+      "navLabels": {
+        "home": "Home",
+        "about_us": "About",
+        "services": "Services",
+        "contact": "Contact"
+      },
+      "footerHeading": "Let’s build something useful together.",
+      "copyright": "Northstar Works. All rights reserved."
+    },
+    "home": {
+      "heroEyebrow": "Trusted local expertise",
+      "heroTitle": "Clear ideas. Reliable execution.",
+      "heroSummary": "A reusable Marketplace starter showing strict visual editing, selected-page navigation, responsive design, and package-ready theme tokens.",
+      "bannerImageUrl": "/placeholder.svg",
+      "primaryCtaLabel": "Start a Conversation",
+      "secondaryCtaLabel": "Learn About Us",
+      "introTitle": "Designed around your real business needs",
+      "introBody": "Every editable value comes from site data, every route supports static export, and every collection remains editable when empty.",
+      "featuresHeading": "Why customers choose us",
+      "features": [
+        { "title": "Focused", "body": "We keep priorities clear from the first conversation." },
+        { "title": "Flexible", "body": "Our approach adapts to different requirements and timelines." },
+        { "title": "Dependable", "body": "We communicate clearly and deliver what we promise." }
+      ]
+    },
+    "about": {
+      "heading": "A practical partner for meaningful work",
+      "body": "Northstar Works combines careful planning, experienced delivery, and long-term customer support. Replace these demo values in site-data.json when adapting the starter to a real design.",
+      "imageUrl": "/placeholder.svg"
+    },
+    "servicesPage": {
+      "heading": "Services built around outcomes",
+      "intro": "Each service card is one atomic list item with its own image, description, and repeatable feature list."
+    },
+    "services": [
+      {
+        "id": "advisory",
+        "name": "Advisory",
+        "description": "Structured guidance that turns an unclear requirement into an actionable plan.",
+        "imageUrl": "/placeholder.svg",
+        "features": ["Discovery session", "Written recommendations", "Delivery roadmap"]
+      },
+      {
+        "id": "delivery",
+        "name": "Project Delivery",
+        "description": "End-to-end coordination with clear milestones and accountable communication.",
+        "imageUrl": "/placeholder.svg",
+        "features": ["Planning", "Implementation", "Handover support"]
+      }
+    ],
+    "contact": {
+      "heading": "Tell us what you need",
+      "intro": "Share your goals and our team will respond with the right next step.",
+      "phone": "+94 11 234 5678",
+      "email": "hello@northstar.example",
+      "address": "100 Market Street, Colombo, Sri Lanka",
+      "formTitle": "Send an enquiry",
+      "submitLabel": "Send Message"
+    }
+  },
+  "media": {},
+  "seo": null
+}

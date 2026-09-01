@@ -1,0 +1,389 @@
+{
+  "project": {
+    "id": "shoe-premium-demo",
+    "title": "SoleCharm Footwear & Co.",
+    "status": "APPROVED"
+  },
+  "merchant": {
+    "businessName": "SoleCharm",
+    "description": "Artisanal comfort and conscious footwear designed for mindful wandering, daily runs, and everything in between.",
+    "contact": {
+      "phone": "+1 (800) 492-7653",
+      "email": "hello@solecharm.com",
+      "whatsapp": "15559876543"
+    },
+    "address": {
+      "line1": "428 Artisan Way, Suite 104",
+      "city": "Portland",
+      "district": "Multnomah",
+      "province": "OR",
+      "postalCode": "97201"
+    },
+    "social": {
+      "instagram": "https://instagram.com",
+      "pinterest": "https://pinterest.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    },
+    "logoUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=160&h=160&q=80"
+  },
+  "template": {
+    "id": "shoe-template-premium",
+    "name": "SoleCharm Footwear Premium",
+    "engine": "NEXT_STATIC_EXPORT",
+    "structure": {
+      "version": 2,
+      "name": "SoleCharm Footwear Premium",
+      "pages": ["home", "products", "about_us", "testimonials", "contact"],
+      "theme": {
+        "primaryColor": "#D97748",
+        "secondaryColor": "#F3ECE2",
+        "accentColor": "#EFE4D6",
+        "backgroundColor": "#FAF7F2",
+        "textColor": "#221C18",
+        "headingFont": "Fraunces, serif",
+        "bodyFont": "Inter, sans-serif",
+        "baseSize": "16px",
+        "heroMinHeight": "75vh",
+        "sectionPadding": "5rem"
+      }
+    }
+  },
+  "requirements": {
+    "websiteType": "E-Commerce Footwear",
+    "mainPurpose": "Showcase and order artisanal footwear collections",
+    "requiredPages": ["home", "products", "about_us", "testimonials", "contact"]
+  },
+  "content": {
+    "common": {
+      "websiteTitle": "SoleCharm",
+      "tagline": "Step Into Something You'll Truly Love.",
+      "shortDescription": "Artisanal comfort and conscious footwear designed for mindful wandering, daily runs, and everything in between.",
+      "logoUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=160&h=160&q=80",
+      "currency": "$",
+      "whatsappNumber": "15559876543",
+      "navLabels": {
+        "home": "Home",
+        "products": "Products",
+        "about_us": "About",
+        "testimonials": "Testimonials",
+        "contact": "Contact"
+      },
+      "footerHeading": "SoleCharm",
+      "footerDescription": "We design thoughtful, featherlight footwear that respects both your feet and the planet. Crafted with natural cork, organic linens, and recycled road grip.",
+      "freeShippingBadge": "Free US Shipping",
+      "returnsBadge": "30-Day Returns",
+      "newsletterTitle": "Stay in Step",
+      "newsletterDescription": "Get secret drops, shoe care tips, and 15% off your first pair.",
+      "copyright": "SoleCharm, Inc. All rights reserved."
+    },
+    "home": {
+      "announcementBadge": "New 2026 Sustainable Collection is Here",
+      "heroTitle": "Step Into Something You’ll Truly Love.",
+      "heroSubtitle": "Mindfully crafted footwear balancing cloud-soft comfort, organic materials, and gentle aesthetics. Built for leisurely mornings, steady trail days, and every step between.",
+      "primaryCtaLabel": "Explore Collection",
+      "secondaryCtaLabel": "Our Craft Story",
+      "bannerImageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+      "heroPickBadge": "Hero Pick",
+      "heroProductTitle": "Aurora Foam Runner",
+      "heroProductSubtitle": "Bio-Foam™ Rebound • Organic Knit",
+      "heroProductPrice": "$138",
+      "socialProofCount": "14,000+ happy walkers",
+      "socialProofRating": "★ 4.9/5 Rating (950+ verified reviews)",
+      "carouselBadge": "Spotlight Series",
+      "carouselHeading": "Featured Collections",
+      "carouselSubheading": "Swipe through our newest releases hand-assembled with eco-conscious materials and all-day ergonomic support.",
+      "carouselSlides": [
+        {
+          "tag": "Spring Release",
+          "title": "The Aurora Runner",
+          "subtitle": "Engineered with responsive cloud-foam cushioning and breathable bio-knit yarn for pure lightness.",
+          "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=80",
+          "ctaLabel": "Shop Aurora"
+        },
+        {
+          "tag": "Heritage Craft",
+          "title": "Goodyear-Welt Boots",
+          "subtitle": "Handcrafted full-grain oiled nubuck built for lifetime resoleability and timeless outdoor wandering.",
+          "imageUrl": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=1200&q=80",
+          "ctaLabel": "Explore Boots"
+        },
+        {
+          "tag": "Natural Ease",
+          "title": "Cloudwalk Slip-Ons",
+          "subtitle": "Soft washed linen with self-molding cork insoles. Slide in, feel supported, walk with freedom.",
+          "imageUrl": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1200&q=80",
+          "ctaLabel": "Discover Slip-Ons"
+        }
+      ],
+      "categoriesBadge": "Curated Categories",
+      "categoriesHeading": "Crafted for Every Pace",
+      "categoriesSubheading": "Whether taking gentle laps around town or scaling rocky weekend ridges, find the right fit for your journey.",
+      "featuredProductsHeading": "Most Loved Footwear",
+      "featuredProductsBadge": "Customer Favorites",
+      "promiseTitle": "The SoleCharm Promise",
+      "promiseHeading": "Designed to make every step feel like home.",
+      "promiseDescription": "We believe your footwear should never require a painful compromise. We merge anatomical contouring with responsibly sourced textiles for unmatched joy.",
+      "promiseCards": [
+        {
+          "title": "Handcrafted Quality",
+          "description": "Carefully tailored seams, organic linens, and supple pull-up leathers."
+        },
+        {
+          "title": "30-Day Wear Trial",
+          "description": "Walk in them, test them outdoors. If you are not in love, returns are effortless."
+        },
+        {
+          "title": "Direct WhatsApp Help",
+          "description": "Chat with real shoe fitters before ordering for personalized size advice."
+        }
+      ],
+      "testimonialsHeading": "What Walkers Are Saying",
+      "testimonialsBadge": "Kind Words",
+      "newsletterBannerTitle": "Enjoy 15% Off Your First Walk With Us",
+      "newsletterBannerSubtitle": "Subscribe for early access to small-batch drops, sustainable shoe care guides, and exclusive community events.",
+      "newsletterCtaLabel": "Claim 15% Off"
+    },
+    "productsPage": {
+      "heading": "All Shoes & Sandals",
+      "badge": "Full Footwear Collection",
+      "intro": "Filter by your preferred size, handcrafted material, or natural shape. Every pair is crafted with ergonomic comfort and clean sustainability in mind."
+    },
+    "categories": [
+      {
+        "slug": "Running",
+        "name": "Running & Trail",
+        "description": "Featherlight responsive runners made with algae rebound foams and recycled bio-knit yarns.",
+        "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+        "itemCount": "4 Styles"
+      },
+      {
+        "slug": "Casual",
+        "name": "Casual & Slip-Ons",
+        "description": "Softened natural flax linens and supple suedes on contoured cork beds for daily ease.",
+        "imageUrl": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=800&q=80",
+        "itemCount": "3 Styles"
+      },
+      {
+        "slug": "Sandals",
+        "name": "Sandals & Slides",
+        "description": "Anatomical footbed sandals with oiled vegetable-tanned leather straps and solid brass buckles.",
+        "imageUrl": "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=800&q=80",
+        "itemCount": "2 Styles"
+      },
+      {
+        "slug": "Boots",
+        "name": "Heritage Boots",
+        "description": "Goodyear-welted full-grain leather boots designed for decades of resoleable exploration.",
+        "imageUrl": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=800&q=80",
+        "itemCount": "2 Styles"
+      }
+    ],
+    "products": [
+      {
+        "id": "sol-001",
+        "name": "Aurora Foam Runner",
+        "brand": "Solstice",
+        "category": "Running",
+        "price": 138,
+        "originalPrice": 165,
+        "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+        "rating": 4.9,
+        "reviewsCount": 142,
+        "isNew": true,
+        "isBestSeller": true,
+        "description": "Engineered with responsive cloud-foam cushioning and breathable bio-knit yarn, the Aurora Foam Runner is crafted for both morning runs and effortless all-day stride."
+      },
+      {
+        "id": "sol-002",
+        "name": "Cloudwalk Linen Slip-On",
+        "brand": "Petal & Co.",
+        "category": "Casual",
+        "price": 94,
+        "originalPrice": 110,
+        "imageUrl": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "rating": 4.8,
+        "reviewsCount": 89,
+        "isNew": false,
+        "isBestSeller": true,
+        "description": "An effortless slip-on made of softened organic linen and cushioned cork footbeds that mold naturally to your feet over time."
+      },
+      {
+        "id": "sol-003",
+        "name": "Solstice Coastline Slide",
+        "brand": "Solstice",
+        "category": "Sandals",
+        "price": 68,
+        "originalPrice": 85,
+        "imageUrl": "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=1000&q=80",
+        "rating": 4.7,
+        "reviewsCount": 63,
+        "isNew": false,
+        "isBestSeller": true,
+        "description": "A minimalist contoured leather slide with double-strap buckle details, bringing breezy coastal charm to city strolls."
+      },
+      {
+        "id": "sol-004",
+        "name": "Ridgeport Heritage Boot",
+        "brand": "Northline",
+        "category": "Boots",
+        "price": 185,
+        "originalPrice": 220,
+        "imageUrl": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=1000&q=80",
+        "rating": 5.0,
+        "reviewsCount": 118,
+        "isNew": false,
+        "isBestSeller": true,
+        "description": "Classic 6-inch work boot silhouette hand-crafted with Goodyear-welt construction, full-grain oiled leather, and a shock-absorbing Vibram lug sole."
+      },
+      {
+        "id": "sol-005",
+        "name": "Haven Suede Loafer",
+        "brand": "Petal & Co.",
+        "category": "Casual",
+        "price": 115,
+        "originalPrice": 140,
+        "imageUrl": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=1000&q=80",
+        "rating": 4.9,
+        "reviewsCount": 76,
+        "isNew": true,
+        "isBestSeller": false,
+        "description": "Buttery Spanish calf suede with a collapsible heel for two ways to wear: refined driving loafer or easy lounge mule."
+      },
+      {
+        "id": "sol-006",
+        "name": "Zephyr Lightweight Trainer",
+        "brand": "Solstice",
+        "category": "Running",
+        "price": 128,
+        "originalPrice": 150,
+        "imageUrl": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "rating": 4.8,
+        "reviewsCount": 54,
+        "isNew": true,
+        "isBestSeller": false,
+        "description": "Designed for cardio, agility, and tempo workouts with a dual-density bio-cushion that protects joints during impact."
+      }
+    ],
+    "about": {
+      "badge": "Our Purpose & Heritage",
+      "heading": "Footwear made for slow strolls & lifelong journeys.",
+      "intro": "SoleCharm began in a sunlit Portland studio with a simple sketch: What if a shoe could feel like barefoot grass while looking elegantly at home in any coffee shop or mountain trail?",
+      "workshopImage1": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1200&q=80",
+      "workshopImage2": "https://images.unsplash.com/photo-1449505278894-297fdb3edbc1?auto=format&fit=crop&w=800&q=80",
+      "valuesBadge": "What We Stand For",
+      "valuesHeading": "Values in Every Stitch",
+      "valuesSubheading": "We measure success not by mass volume, but by how light your feet feel after a long day on the move.",
+      "values": [
+        {
+          "title": "Conscious Materials",
+          "description": "We replace petroleum foams with natural cork, organic flax linen, and algae-harvested Bio-Foam™ rebound cushions."
+        },
+        {
+          "title": "Anatomical Soles",
+          "description": "Footbeds contoured to human biomechanics — roomy toe boxes, supportive arches, and zero painful pinch points."
+        },
+        {
+          "title": "Artisanal Partnerships",
+          "description": "Produced in fair-wage workshops across Portugal and Spain with generational leather and cobbling traditions."
+        },
+        {
+          "title": "Lifetime Resoleability",
+          "description": "Our Heritage boots feature authentic Goodyear welt stitches so your favorite shoes outlive fleeting fast-fashion cycles."
+        }
+      ],
+      "teamBadge": "The Makers",
+      "teamHeading": "Meet the Heart Behind SoleCharm",
+      "teamSubheading": "A small, devoted collective of designers, shoemakers, and eco-innovators.",
+      "team": [
+        {
+          "name": "Aria Thorne",
+          "role": "Founder & Lead Designer",
+          "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+          "bio": "Former footwear biomechanist obsessed with designing shoes that never ask you to choose between aesthetics and all-day ease."
+        },
+        {
+          "name": "Mateo Silva",
+          "role": "Master Cobbler & Sourcing",
+          "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+          "bio": "3rd-generation shoemaker overseeing our small-batch partner tanneries in Porto and Valencia."
+        },
+        {
+          "name": "Hanna Lindqvist",
+          "role": "Materials & Circularity",
+          "imageUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80",
+          "bio": "Pioneering closed-loop recyclable sole compounds and organic dye baths derived from discarded olive leaves."
+        }
+      ],
+      "ctaHeading": "Ready to find your favorite pair?",
+      "ctaDescription": "Take a 30-day walk in any of our styles. If they aren’t the most comfortable shoes you’ve owned, returns are completely on us.",
+      "ctaButtonLabel": "Shop the Collection"
+    },
+    "testimonials": [
+      {
+        "id": "t-1",
+        "name": "Elena Vance",
+        "location": "Seattle, WA",
+        "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80",
+        "rating": 5,
+        "quote": "I walk roughly 12,000 steps a day as an architect. The Aurora Foam Runners are by far the most breathable, foot-hugging sneakers I've ever owned. Zero blister break-in period.",
+        "shoePurchased": "Aurora Foam Runner (Oatmeal)",
+        "date": "2 weeks ago"
+      },
+      {
+        "id": "t-2",
+        "name": "Marcus Thorne",
+        "location": "Austin, TX",
+        "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
+        "rating": 5,
+        "quote": "The ordering via WhatsApp was surprisingly refreshing and personal. The SoleCharm team helped me pick the right Chelsea boot size. Outstanding craft and leather scent!",
+        "shoePurchased": "Kinsale Chelsea Boot (Chestnut)",
+        "date": "1 month ago"
+      },
+      {
+        "id": "t-3",
+        "name": "Clara Beauchamp",
+        "location": "Montreal, Canada",
+        "avatarUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80",
+        "rating": 5,
+        "quote": "The Cloudwalk Slip-Ons feel like gentle hugs for tired feet. I adore the natural linen aesthetic and warm earth tones. Going to get another pair in Clay Rose.",
+        "shoePurchased": "Cloudwalk Linen Slip-On (Warm Sand)",
+        "date": "3 weeks ago"
+      },
+      {
+        "id": "t-4",
+        "name": "David Kim",
+        "location": "San Francisco, CA",
+        "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80",
+        "rating": 5,
+        "quote": "Sierra Trekkers conquered a rainy 14-mile trek in the Cascades with zero dampness or slippage on mossy rocks. Quality that puts luxury outdoor brands to shame.",
+        "shoePurchased": "Sierra Trekker Trail Boot",
+        "date": "A month ago"
+      }
+    ],
+    "testimonialsPage": {
+      "badge": "Real Walker Voices",
+      "heading": "Stories from the Sole",
+      "intro": "Nothing gives us greater joy than hearing about your morning trails, city strolls, and blissful zero-pain days.",
+      "featuredHeading": "Featured Community Story",
+      "bottomCtaHeading": "Have your own story to share?",
+      "bottomCtaDescription": "Send us your adventures wearing SoleCharm on Instagram or email us your thoughts for 20% off your next style.",
+      "bottomCtaButton": "Explore All Footwear"
+    },
+    "contact": {
+      "badge": "Get in Touch",
+      "heading": "We’d Love to Hear From You",
+      "intro": "Questions regarding size recommendations, bespoke inquiries, or order updates? Our warm team is always here to help.",
+      "formTitle": "Send Us a Message",
+      "submitLabel": "Send Message",
+      "phone": "+1 (800) 492-7653",
+      "email": "hello@solecharm.com",
+      "address": "428 Artisan Way, Suite 104, Portland, OR 97201",
+      "hours": "Mon - Sat: 9:00 AM – 7:00 PM PST",
+      "whatsappConciergeTitle": "Instant WhatsApp Concierge",
+      "whatsappConciergeDescription": "Prefer real-time chat? Connect with our personal shoemakers directly on WhatsApp for instantaneous size guidance and fast ordering."
+    }
+  },
+  "media": {},
+  "seo": null
+}

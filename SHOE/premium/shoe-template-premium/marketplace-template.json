@@ -1,0 +1,309 @@
+{
+  "framework": "nextjs-static-export",
+  "version": 2,
+  "visualEditing": {
+    "contractVersion": 1,
+    "mode": "strict",
+    "controlOnlyPaths": [
+      "common.currency",
+      "common.whatsappNumber",
+      "products[*].id",
+      "testimonials[*].id",
+      "categories[*].slug"
+    ]
+  },
+  "siteDataFile": "src/data/site-data.json",
+  "outputDirectory": "out",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "basePathEnvVar": "NEXT_PUBLIC_SITE_BASE_PATH",
+  "pages": [
+    { "id": "home", "label": "Home", "route": "/", "required": true },
+    { "id": "products", "label": "Products", "route": "/products" },
+    { "id": "about_us", "label": "About Us", "route": "/about" },
+    { "id": "testimonials", "label": "Testimonials", "route": "/testimonials" },
+    { "id": "contact", "label": "Contact", "route": "/contact", "required": true }
+  ],
+  "editorSchema": {
+    "version": 1,
+    "sections": [
+      {
+        "id": "common",
+        "path": "common",
+        "type": "object",
+        "label": "Brand & Header/Footer Content",
+        "fields": [
+          { "key": "websiteTitle", "type": "text", "label": "Brand name", "required": true },
+          { "key": "tagline", "type": "text", "label": "Tagline" },
+          { "key": "shortDescription", "type": "textarea", "label": "Brand summary" },
+          { "key": "logoUrl", "type": "image", "label": "Brand logo", "recommendedWidth": 512, "recommendedHeight": 512 },
+          { "key": "currency", "type": "text", "label": "Currency symbol" },
+          { "key": "whatsappNumber", "type": "text", "label": "WhatsApp phone (digits only)" },
+          {
+            "key": "navLabels",
+            "type": "object",
+            "label": "Navigation links",
+            "fields": [
+              { "key": "home", "type": "text", "label": "Home label" },
+              { "key": "products", "type": "text", "label": "Products label" },
+              { "key": "about_us", "type": "text", "label": "About label" },
+              { "key": "testimonials", "type": "text", "label": "Testimonials label" },
+              { "key": "contact", "type": "text", "label": "Contact label" }
+            ]
+          },
+          { "key": "footerHeading", "type": "text", "label": "Footer brand title" },
+          { "key": "freeShippingBadge", "type": "text", "label": "Free shipping badge" },
+          { "key": "returnsBadge", "type": "text", "label": "Returns badge" },
+          { "key": "newsletterTitle", "type": "text", "label": "Footer newsletter title" },
+          { "key": "newsletterDescription", "type": "textarea", "label": "Footer newsletter description" },
+          { "key": "copyright", "type": "text", "label": "Copyright text" }
+        ]
+      },
+      {
+        "id": "home",
+        "path": "home",
+        "pageKey": "home",
+        "type": "object",
+        "label": "Home Page",
+        "fields": [
+          { "key": "announcementBadge", "type": "text", "label": "Announcement pill badge" },
+          { "key": "heroTitle", "type": "text", "label": "Hero main heading", "required": true },
+          { "key": "heroSubtitle", "type": "textarea", "label": "Hero description", "required": true },
+          { "key": "primaryCtaLabel", "type": "text", "label": "Primary button label" },
+          { "key": "secondaryCtaLabel", "type": "text", "label": "Secondary button label" },
+          { "key": "bannerImageUrl", "type": "image", "label": "Hero product photo", "recommendedWidth": 1000, "recommendedHeight": 750 },
+          { "key": "heroPickBadge", "type": "text", "label": "Hero card badge" },
+          { "key": "heroProductTitle", "type": "text", "label": "Hero featured shoe title" },
+          { "key": "heroProductSubtitle", "type": "text", "label": "Hero featured shoe subtitle" },
+          { "key": "heroProductPrice", "type": "text", "label": "Hero featured shoe price" },
+          { "key": "socialProofCount", "type": "text", "label": "Social proof walker count" },
+          { "key": "socialProofRating", "type": "text", "label": "Social proof rating text" },
+          { "key": "carouselBadge", "type": "text", "label": "Carousel section badge" },
+          { "key": "carouselHeading", "type": "text", "label": "Carousel section title" },
+          { "key": "carouselSubheading", "type": "textarea", "label": "Carousel section description" },
+          {
+            "key": "carouselSlides",
+            "type": "list",
+            "label": "Spotlight Carousel Slides",
+            "minItems": 1,
+            "maxItems": 6,
+            "fields": [
+              { "key": "tag", "type": "text", "label": "Tag badge" },
+              { "key": "title", "type": "text", "label": "Slide title", "required": true },
+              { "key": "subtitle", "type": "textarea", "label": "Slide description" },
+              { "key": "imageUrl", "type": "image", "label": "Slide image", "recommendedWidth": 1200, "recommendedHeight": 800 },
+              { "key": "ctaLabel", "type": "text", "label": "Button text" }
+            ]
+          },
+          { "key": "categoriesBadge", "type": "text", "label": "Categories section badge" },
+          { "key": "categoriesHeading", "type": "text", "label": "Categories section title" },
+          { "key": "categoriesSubheading", "type": "textarea", "label": "Categories section description" },
+          { "key": "featuredProductsHeading", "type": "text", "label": "Customer favorites heading" },
+          { "key": "featuredProductsBadge", "type": "text", "label": "Customer favorites badge" },
+          { "key": "promiseTitle", "type": "text", "label": "Brand promise eyebrow" },
+          { "key": "promiseHeading", "type": "text", "label": "Brand promise heading" },
+          { "key": "promiseDescription", "type": "textarea", "label": "Brand promise summary" },
+          {
+            "key": "promiseCards",
+            "type": "list",
+            "label": "Brand Promise Pillars",
+            "minItems": 1,
+            "maxItems": 4,
+            "fields": [
+              { "key": "title", "type": "text", "label": "Pillar title", "required": true },
+              { "key": "description", "type": "textarea", "label": "Pillar description" }
+            ]
+          },
+          { "key": "testimonialsHeading", "type": "text", "label": "Home reviews heading" },
+          { "key": "testimonialsBadge", "type": "text", "label": "Home reviews badge" },
+          { "key": "newsletterBannerTitle", "type": "text", "label": "Promo banner heading" },
+          { "key": "newsletterBannerSubtitle", "type": "textarea", "label": "Promo banner subtitle" },
+          { "key": "newsletterCtaLabel", "type": "text", "label": "Promo button text" }
+        ]
+      },
+      {
+        "id": "productsPage",
+        "path": "productsPage",
+        "pageKey": "products",
+        "type": "object",
+        "label": "Products Page Header",
+        "fields": [
+          { "key": "heading", "type": "text", "label": "Products heading", "required": true },
+          { "key": "badge", "type": "text", "label": "Products page badge" },
+          { "key": "intro", "type": "textarea", "label": "Products page introduction" }
+        ]
+      },
+      {
+        "id": "categories",
+        "path": "categories",
+        "pageKey": "home",
+        "type": "list",
+        "label": "Product Categories",
+        "minItems": 1,
+        "maxItems": 6,
+        "fields": [
+          { "key": "name", "type": "text", "label": "Category name", "required": true },
+          { "key": "description", "type": "textarea", "label": "Short description" },
+          { "key": "imageUrl", "type": "image", "label": "Category image", "recommendedWidth": 800, "recommendedHeight": 1000 },
+          { "key": "itemCount", "type": "text", "label": "Styles count tag" }
+        ]
+      },
+      {
+        "id": "products",
+        "path": "products",
+        "pageKey": "products",
+        "type": "list",
+        "label": "Shoe Catalog",
+        "minItems": 1,
+        "maxItems": 24,
+        "fields": [
+          { "key": "name", "type": "text", "label": "Shoe name", "required": true },
+          { "key": "brand", "type": "text", "label": "Brand line" },
+          { "key": "category", "type": "text", "label": "Category name" },
+          { "key": "price", "type": "number", "label": "Current price", "required": true },
+          { "key": "originalPrice", "type": "number", "label": "Original / Strikethrough price" },
+          { "key": "imageUrl", "type": "image", "label": "Product photo", "recommendedWidth": 1000, "recommendedHeight": 1000 },
+          { "key": "rating", "type": "number", "label": "Rating (1 to 5)" },
+          { "key": "reviewsCount", "type": "number", "label": "Reviews count" },
+          { "key": "isNew", "type": "boolean", "label": "Mark as New Drop" },
+          { "key": "isBestSeller", "type": "boolean", "label": "Mark as Bestseller" },
+          { "key": "description", "type": "textarea", "label": "Product description", "required": true }
+        ]
+      },
+      {
+        "id": "about",
+        "path": "about",
+        "pageKey": "about_us",
+        "type": "object",
+        "label": "About Page",
+        "fields": [
+          { "key": "badge", "type": "text", "label": "Page badge" },
+          { "key": "heading", "type": "text", "label": "Main heading", "required": true },
+          { "key": "intro", "type": "textarea", "label": "Brand story", "required": true },
+          { "key": "workshopImage1", "type": "image", "label": "Workshop photo 1", "recommendedWidth": 1200, "recommendedHeight": 750 },
+          { "key": "workshopImage2", "type": "image", "label": "Workshop photo 2", "recommendedWidth": 800, "recommendedHeight": 750 },
+          { "key": "valuesBadge", "type": "text", "label": "Values section badge" },
+          { "key": "valuesHeading", "type": "text", "label": "Values section title" },
+          { "key": "valuesSubheading", "type": "textarea", "label": "Values description" },
+          {
+            "key": "values",
+            "type": "list",
+            "label": "Brand Values",
+            "minItems": 1,
+            "maxItems": 6,
+            "fields": [
+              { "key": "title", "type": "text", "label": "Value title", "required": true },
+              { "key": "description", "type": "textarea", "label": "Value description" }
+            ]
+          },
+          { "key": "teamBadge", "type": "text", "label": "Team section badge" },
+          { "key": "teamHeading", "type": "text", "label": "Team section title" },
+          { "key": "teamSubheading", "type": "textarea", "label": "Team section description" },
+          {
+            "key": "team",
+            "type": "list",
+            "label": "Team & Makers",
+            "minItems": 1,
+            "maxItems": 6,
+            "fields": [
+              { "key": "name", "type": "text", "label": "Member name", "required": true },
+              { "key": "role", "type": "text", "label": "Role / Title", "required": true },
+              { "key": "imageUrl", "type": "image", "label": "Portrait photo", "recommendedWidth": 400, "recommendedHeight": 400 },
+              { "key": "bio", "type": "textarea", "label": "Biography" }
+            ]
+          },
+          { "key": "ctaHeading", "type": "text", "label": "Bottom CTA heading" },
+          { "key": "ctaDescription", "type": "textarea", "label": "Bottom CTA description" },
+          { "key": "ctaButtonLabel", "type": "text", "label": "Bottom CTA button" }
+        ]
+      },
+      {
+        "id": "testimonialsPage",
+        "path": "testimonialsPage",
+        "pageKey": "testimonials",
+        "type": "object",
+        "label": "Testimonials Page Header & CTA",
+        "fields": [
+          { "key": "badge", "type": "text", "label": "Page badge" },
+          { "key": "heading", "type": "text", "label": "Page heading", "required": true },
+          { "key": "intro", "type": "textarea", "label": "Page introduction" },
+          { "key": "featuredHeading", "type": "text", "label": "Featured review badge text" },
+          { "key": "bottomCtaHeading", "type": "text", "label": "Share story CTA title" },
+          { "key": "bottomCtaDescription", "type": "textarea", "label": "Share story CTA description" },
+          { "key": "bottomCtaButton", "type": "text", "label": "Share story button label" }
+        ]
+      },
+      {
+        "id": "testimonials",
+        "path": "testimonials",
+        "pageKey": "testimonials",
+        "type": "list",
+        "label": "Customer Reviews",
+        "minItems": 1,
+        "maxItems": 12,
+        "fields": [
+          { "key": "name", "type": "text", "label": "Customer name", "required": true },
+          { "key": "location", "type": "text", "label": "City / Location" },
+          { "key": "avatarUrl", "type": "image", "label": "Customer photo", "recommendedWidth": 300, "recommendedHeight": 300 },
+          { "key": "rating", "type": "number", "label": "Star rating (1 to 5)" },
+          { "key": "quote", "type": "textarea", "label": "Review quote", "required": true },
+          { "key": "shoePurchased", "type": "text", "label": "Shoe style purchased" },
+          { "key": "date", "type": "text", "label": "Review date / time tag" }
+        ]
+      },
+      {
+        "id": "contact",
+        "path": "contact",
+        "pageKey": "contact",
+        "type": "object",
+        "label": "Contact Page",
+        "fields": [
+          { "key": "badge", "type": "text", "label": "Page badge" },
+          { "key": "heading", "type": "text", "label": "Heading", "required": true },
+          { "key": "intro", "type": "textarea", "label": "Introduction" },
+          { "key": "formTitle", "type": "text", "label": "Form title" },
+          { "key": "submitLabel", "type": "text", "label": "Submit button label" },
+          { "key": "phone", "type": "tel", "label": "Phone" },
+          { "key": "email", "type": "email", "label": "Email" },
+          { "key": "address", "type": "textarea", "label": "Address" },
+          { "key": "hours", "type": "text", "label": "Hours" },
+          { "key": "whatsappConciergeTitle", "type": "text", "label": "WhatsApp concierge title" },
+          { "key": "whatsappConciergeDescription", "type": "textarea", "label": "WhatsApp concierge description" }
+        ]
+      }
+    ]
+  },
+  "themeSchema": {
+    "version": 1,
+    "tokens": [
+      "colors.primary",
+      "colors.secondary",
+      "colors.accent",
+      "colors.background",
+      "colors.text",
+      "typography.headingFont",
+      "typography.bodyFont",
+      "typography.baseSize",
+      "spacing.heroMinHeight",
+      "spacing.sectionPadding"
+    ],
+    "defaults": {
+      "colors": {
+        "primary": "#D97748",
+        "secondary": "#F3ECE2",
+        "accent": "#EFE4D6",
+        "background": "#FAF7F2",
+        "text": "#221C18"
+      },
+      "typography": {
+        "headingFont": "Fraunces, serif",
+        "bodyFont": "Inter, sans-serif",
+        "baseSize": "16px"
+      },
+      "spacing": {
+        "heroMinHeight": "75vh",
+        "sectionPadding": "5rem"
+      }
+    }
+  }
+}
